@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Code Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+</head>
+<body>
+    <main class="app">
+        <h1>QR Code Generator</h1>
+        <p class="subtitle">Masukkan link untuk membuat QR Code.</p>
+
+        <form id="qrForm">
+            <label for="urlInput">Link atau URL</label>
+            <div class="input-row">
+                <input id="urlInput" type="text" placeholder="contoh.com" autocomplete="url" required>
+                <button type="submit">Buat QR</button>
+            </div>
+        </form>
+
+        <section class="result" aria-live="polite">
+            <div id="qrCode" class="qr-code"></div>
+            <p id="emptyState">QR Code akan tampil di sini.</p>
+            <button id="downloadButton" class="download-button hidden" type="button">Unduh PNG</button>
+        </section>
+        <p id="message" class="message"></p>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
